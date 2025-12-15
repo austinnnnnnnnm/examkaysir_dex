@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Shoe Details</h1>
+    </header>
+    <main>
+        <div class="details-page-container">
+            <a href="index.html" class="back-button">&larr; Back to Store</a>
+            <div id="product-details-content">
+                <!-- Product details will be populated by JavaScript -->
+                <p class="loading-text">Loading product details...</p>
+            </div>
+        </div>
+    </main>
+
+    <!--
+        We need the product data and a script to display it.
+        'script.js' contains the product data.
+        'details.js' will contain the logic for this page.
+    -->
+    <script src="script.js"></script> 
+    <script src="details.js"></script> 
+</body>
+</html>
